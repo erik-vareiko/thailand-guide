@@ -1,5 +1,5 @@
 export type Cat = 'food' | 'sights' | 'beach' | 'market' | 'massage' | 'bars' | 'adult' | 'event' | 'trip';
-export type City = 'bkk' | 'pty' | 'hkt' | 'cnx' | 'kbv' | 'usm';
+export type City = 'bkk' | 'pty' | 'hhq' | 'hkt' | 'phi' | 'kbv' | 'usm' | 'cnx';
 
 export interface Place {
   id: number;

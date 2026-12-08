@@ -1,7 +1,7 @@
 // Merges research/places-*.json into src/data/places.json and copies the practical info
 // and the night-life guide. Checks every place: fields, city bounds, opening-hours syntax.
 // Usage: npm run data
-import { copyFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -14,7 +14,9 @@ const D = join(root, 'src', 'data');
 const BOUNDS = {
   bkk: [13.3, 98.9, 14.6, 101.0], // Ayutthaya, Kanchanaburi and the floating markets count as Bangkok trips
   pty: [12.6, 100.7, 13.1, 101.1],
+  hhq: [12.2, 99.7, 12.95, 100.1], // incl. Cha-am, Pranburi, Sam Roi Yot
   hkt: [7.5, 97.5, 8.8, 98.9], // Similan and Phang Nga Bay included
+  phi: [7.6, 98.65, 7.95, 98.85],
   cnx: [18.4, 98.4, 19.4, 99.3], // Elephant Nature Park is ~60 km north
   kbv: [7.6, 98.6, 8.3, 99.4], // Emerald Pool is inland to the east
   usm: [9.3, 99.6, 9.9, 100.2],
@@ -63,7 +65,13 @@ for (const p of all) {
   }
 }
 writeFileSync(join(D, 'places.json'), JSON.stringify(all, null, 0) + '\n');
-copyFileSync(join(R, 'practical.json'), join(D, 'practical.json'));
+// Practical info, plus season notes for cities added later (research/season-<city>.txt).
+const practical = JSON.parse(readFileSync(join(R, 'practical.json'), 'utf8'));
+for (const city of CITY_ORDER) {
+  const f = join(R, `season-${city}.txt`);
+  if (existsSync(f) && !practical.season.some(([c]) => c === city)) practical.season.push([city, readFileSync(f, 'utf8').trim()]);
+}
+writeFileSync(join(D, 'practical.json'), JSON.stringify(practical, null, 1) + '\n');
 // The night guide is the main briefing plus optional extra sections (dating apps).
 const extra = ['dating.md'].filter((f) => existsSync(join(R, f))).map((f) => readFileSync(join(R, f), 'utf8'));
 writeFileSync(join(D, 'night.md'), [readFileSync(join(R, 'adult-guide.md'), 'utf8'), ...extra].join('\n\n'));

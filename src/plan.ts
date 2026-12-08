@@ -20,6 +20,18 @@ export const GUIDE: Record<City, { title: string; text: string; picks: string[];
     picks: ['Phuket Old Town (Thalang Road & Soi Romanee)', 'One Chun', 'Mee Ton Poe', 'Lard Yai Sunday Walking Street', 'Wat Chalong', 'Phuket Big Buddha', 'Kata Noi Beach', 'Karon Viewpoint', 'Nai Harn Beach', 'Promthep Cape', 'Rawai Seafood Market', 'Phi Phi & Maya Bay day trip', 'Phang Nga Bay & James Bond Island'],
     warn: 'Тук-туки и такси на Пхукете — одни из самых дорогих в стране: берите Bolt или Grab. Красный флаг на пляже — не купаться: рип-течения уносят людей каждый сезон. В бухте Майя купаться нельзя.',
   },
+  hhq: {
+    title: 'Королевский курорт у Бангкока',
+    text: 'Тихий семейный курорт в 3 часах от Бангкока: поезд до старого деревянного вокзала, дворец Мрикхадаяван у моря, закат на Кхао Такиап. Утром — утка и каша на рынке Чатчай, вечером — морепродукты на сваях и ночной рынок, по выходным — арт-рынки Cicada и Tamarind. Отдельный день — пещера Пхрая Након в нацпарке Сам Рой Йот.',
+    picks: ['Hua Hin Railway Station (historic building)', 'Chatchai Market', 'Hia Chai Roast Duck (Chatchai Market)', 'Hua Hin Beach', 'Mrigadayavan Palace', 'Wat Khao Takiab (Monkey Mountain)', 'Khao Takiab Beach', 'Chao Lay Seafood', 'Hua Hin Night Market', 'Cicada Market', 'Tamarind Market', 'Phraya Nakhon Cave (Khao Sam Roi Yot NP)'],
+    warn: 'Удобнее всего добираться дневным экспрессом в 7:30 из Бангкока (~3 ч, билеты за 30 дней). На ночном рынке морепродукты дороже, чем в ресторанах — уточняйте цену за кг. На Кхао Такиап обезьяны выхватывают еду и сумки. До конца декабря в море бывают медузы.',
+  },
+  phi: {
+    title: 'Остров без машин',
+    text: 'Тонсай — деревня на перешейке между двумя бухтами: еда, бары и пирс. Утром — смотровая над островом, днём — лонгтейл на Пхи-Пхи-Лей (Пиле, Майя, пещера Викингов) и Бамбуковый остров. Вечером — огненное шоу на Ло Даламе. Тише и чище — Лонг-Бич и Лаем Тонг.',
+    picks: ['Phi Phi Viewpoint (1, 2, 3)', 'Garlic 1992', 'Phi Phi Leh longtail tour from Tonsai', 'Maya Bay', 'Bamboo Island (Koh Mai Phai)', 'Long Beach (Hat Yao)', 'Monkey Beach', 'The Mango Garden', 'Loh Dalum Beach', 'Slinky Beach Bar', 'Shark Point sunrise snorkel', 'Laem Tong Beach'],
+    warn: 'На пирсе Тонсай берут сбор ฿20, а нацпарк (Майя, Пиле, Бамбу) — ฿400 в день: держите наличные, банкоматы берут ~฿220 за снятие. Машин и скутеров нет. У Ло Далама басы до 1–2 ночи — для сна выбирайте жильё подальше.',
+  },
   cnx: {
     title: 'Храмы, кхао сой и прохладные ночи',
     text: 'Старый город обходится пешком за день: Ват Чеди Луанг, Ват Пхра Сингх, ворота Тхапхэ. Утром — красный сонгтэо на Дой Сутхеп, на обед — кхао сой. По субботам ночной рынок на Вуалай, по воскресеньям — на Ратчадамноен от ворот Тхапхэ. Ночи в декабре и январе прохладные: возьмите кофту.',

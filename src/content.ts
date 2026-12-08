@@ -44,12 +44,14 @@ export const CATS: Record<Cat, { label: string; g: Group }> = {
 export const CITIES: Record<City, { label: string; c: [number, number]; z: number }> = {
   bkk: { label: 'Бангкок', c: [13.745, 100.53], z: 11.6 },
   pty: { label: 'Паттайя', c: [12.925, 100.875], z: 12.4 },
+  hhq: { label: 'Хуахин', c: [12.56, 99.955], z: 12.2 },
   hkt: { label: 'Пхукет', c: [7.89, 98.33], z: 10.6 },
+  phi: { label: 'Пхи-Пхи', c: [7.74, 98.77], z: 13.2 },
   cnx: { label: 'Чиангмай', c: [18.79, 98.985], z: 12.8 },
   kbv: { label: 'Краби', c: [8.04, 98.85], z: 11.2 },
   usm: { label: 'Самуи и Панган', c: [9.62, 100.0], z: 10.2 },
 };
-export const CITY_ORDER: City[] = ['bkk', 'pty', 'hkt', 'cnx', 'kbv', 'usm'];
+export const CITY_ORDER: City[] = ['bkk', 'pty', 'hhq', 'hkt', 'phi', 'kbv', 'usm', 'cnx'];
 
 /** Utility layers are neutral on the map: an icon, not a colour, tells them apart. */
 export const POI: Record<PoiKind, { label: string; one: string; note: string }> = {
