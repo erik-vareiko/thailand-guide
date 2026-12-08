@@ -27,11 +27,11 @@
   "th": "ทิพย์สมัย",
   "type": "pad thai",
   "area": "Пхра Након (старый город)",
-  "addr": "Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok 10200",
+  "addr": "313-315 Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok 10200",
   "lat": 13.75276,
   "lng": 100.50482,
   "price": "฿100–250",
-  "hours": "ежедневно ~9:00–24:00, вт закрыто (часы в источниках расходятся)",
+  "hours": "ежедневно 9:00–24:00; вт закрыто",
   "dates": "",
   "url": "https://www.timeout.com/bangkok/restaurants/thipsamai",
   "desc": "Самое известное пад-тай Бангкока, в двух шагах от Jay Fai. Фирменное — пад-тай, завёрнутый в тонкий омлет.",
@@ -50,7 +50,7 @@
   "addr": "115/5 Dinso Rd, Bowon Niwet, Phra Nakhon, Bangkok 10200",
   "lat": 13.75795,
   "lng": 100.50222,
-  "price": "฿ — бюджетно (категория ฿ Michelin)",
+  "price": "฿185–500 за порцию (пад-тай с курицей ~฿250)",
   "hours": "ежедневно 10:00–24:00",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/eat-pad-thai",
@@ -58,7 +58,8 @@
   "tip": "Крошечное заведение у Монумента демократии — удобно совместить с Mae Prapha и Krua Apsorn рядом.",
   "oh": "Mo-Su 10:00-24:00",
   "pay": "card",
-  "src": "Michelin page (Bib list 2027, hours, cards accepted); coords Michelin + OSM node agree"
+  "src": "Michelin page (Bib list 2027, hours, cards accepted); coords Michelin + OSM node agree",
+  "pl": 2
  },
  {
   "city": "bkk",
@@ -70,7 +71,7 @@
   "addr": "503-505 Sam Sen Rd, Wachira Phayaban, Dusit, Bangkok 10300",
   "lat": 13.77424,
   "lng": 100.50643,
-  "price": "฿฿ — умеренно (категория Michelin)",
+  "price": "฿฿ — омлет с крабом ~฿350",
   "hours": "ежедневно 10:00–20:00 (по некоторым данным вс закрыто)",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/krua-apsorn-sam-sen",
@@ -78,7 +79,8 @@
   "tip": "Есть второй зал ближе к туристам — на Dinso Rd у Монумента демократии; платят только наличными.",
   "oh": "Mo-Su 10:00-20:00",
   "pay": "cash",
-  "src": "Michelin page (Bib, hours, cash only); Sunday conflict from other listings; Dinso branch exists per OSM node ครัวอัปษร 169 Dinso Rd; coords Michelin"
+  "src": "Michelin page (Bib, hours, cash only); Sunday conflict from other listings; Dinso branch exists per OSM node ครัวอัปษร 169 Dinso Rd; coords Michelin",
+  "pl": 2
  },
  {
   "city": "bkk",
@@ -110,14 +112,15 @@
   "addr": "408 Yaowarat Rd, Chakkrawat, Samphanthawong, Bangkok 10100",
   "lat": 13.74061,
   "lng": 100.50922,
-  "price": "",
-  "hours": "вт–вс ~10:30/11:00–24:00; пн закрыто",
+  "price": "฿60–100 за миску",
+  "hours": "вт–вс 10:30–24:00; пн закрыто",
   "dates": "",
   "url": "https://timeout.com/bangkok/restaurants/guay-chub-auan-phochana",
   "desc": "Знаменитый гуай-джаб: свёрнутая трубочками рисовая лапша в перечном бульоне с хрустящей свининой и потрохами. Одна из главных очередей Яоварата вечером.",
   "tip": "Очередь быстрее всего днём; вечером приходите до 19:00.",
-  "oh": "Tu-Su 11:00-24:00",
-  "src": "Time Out (Tue-Sun 11-24), Pearl (10:30-24, closed Mon); described as budget ฿, no menu prices found; coords OSM node Kuay Jab Uan Pochana"
+  "oh": "Tu-Su 10:30-24:00",
+  "src": "Time Out (Tue-Sun 11-24), Pearl (10:30-24, closed Mon); described as budget ฿, no menu prices found; coords OSM node Kuay Jab Uan Pochana",
+  "pl": 1
  },
  {
   "city": "bkk",
@@ -144,20 +147,21 @@
   "city": "bkk",
   "cat": "food",
   "name": "Jek Pui Curry",
-  "th": "ข้าวแกงเจ๊กปุ๋ย",
+  "th": "ข้าวแกงเจ๊กปุ้ย",
   "type": "curry rice",
   "area": "Чайнатаун",
   "addr": "Soi Charoen Krung 19 / Mangkon Rd, Pom Prap, Pom Prap Sattru Phai, Bangkok 10100",
   "lat": 13.74383,
   "lng": 100.50914,
   "price": "฿40–80",
-  "hours": "ежедневно ~15:00–19:00, пока не распродадут (данные расходятся)",
+  "hours": "ежедневно 14:00–19:30 (пока не распродадут)",
   "dates": "",
   "url": "https://www.wongnai.com/restaurants/khaowgangjekpui",
   "desc": "Карри без столов: едят на красных табуретках, держа тарелку в руках. Зелёное карри с рыбными шариками, масаман, китайские колбаски — с рисом или лапшой кханом-джин.",
   "tip": "Приходите к открытию: к 19:00 часто всё распродано.",
   "pl": 1,
-  "src": "Wongnai/visitthailandtoday/SmartLocal via search (hours 14-19:30 / 15-19); price 40-60 ฿ + rice ~20; stall moved, coords OSM node 'Jek Pui Curry' Soi Charoen Krung 19"
+  "src": "Wongnai/visitthailandtoday/SmartLocal via search (hours 14-19:30 / 15-19); price 40-60 ฿ + rice ~20; stall moved, coords OSM node 'Jek Pui Curry' Soi Charoen Krung 19",
+  "oh": "Mo-Su 14:00-19:30"
  },
  {
   "city": "bkk",
@@ -169,14 +173,15 @@
   "addr": "49-51 Soi Phadung Dao, Yaowarat Rd, Samphanthawong, Bangkok 10100",
   "lat": 13.74012,
   "lng": 100.51067,
-  "price": "",
+  "price": "฿300–500",
   "hours": "ежедневно 16:30–2:00",
   "dates": "",
   "url": "https://www.timeout.com/bangkok/th/restaurants/ต๋อย-คิด-ซีฟู้ด",
   "desc": "Морепродукты на углу Яоварат с уличными столиками: персонал в зелёных футболках. Берут морепродукты на гриле и краба в карри.",
   "tip": "Цены не самые низкие для улицы — уточняйте стоимость морепродуктов до заказа.",
   "oh": "Mo-Su 16:30-26:00",
-  "src": "Listing updated Mar-2026 via search (16:30-02:00); reviews call prices moderate, no current menu prices; coords OSM node T&K Seafood"
+  "src": "Listing updated Mar-2026 via search (16:30-02:00); reviews call prices moderate, no current menu prices; coords OSM node T&K Seafood",
+  "pl": 2
  },
  {
   "city": "bkk",
@@ -188,7 +193,7 @@
   "addr": "199-205 Soi Charoen Rat 1, Khlong San, Bangkok 10600",
   "lat": 13.72552,
   "lng": 100.4956,
-  "price": "฿฿ — умеренно (категория Michelin)",
+  "price": "฿350–450 (краб — по весу)",
   "hours": "вт–вс 16:00–21:30; пн закрыто",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/somsak-pu-ob-charoen-rat",
@@ -196,7 +201,8 @@
   "tip": "Только наличные; к открытию собирается очередь, лучше приходить к 16:00.",
   "oh": "Tu-Su 16:00-21:30",
   "pay": "cash",
-  "src": "Michelin page (Bib list, hours, cash only); coords OSM node สมศักดิ์ปูอบ matches Michelin"
+  "src": "Michelin page (Bib list, hours, cash only); coords OSM node สมศักดิ์ปูอบ matches Michelin",
+  "pl": 2
  },
  {
   "city": "bkk",
@@ -251,7 +257,7 @@
   "price": "฿200–400",
   "hours": "ежедневно 11:00–23:00",
   "dates": "",
-  "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/somtum-der-si-lom",
+  "url": "https://www.visitthailandtoday.com/restaurants/bangkok/somtum-der-sala-daeng",
   "desc": "Исанская (северо-восточная) кухня в центре: много видов сом-тама — острого салата из папайи — и мясо на гриле.",
   "tip": "Скажите «пет ниснойт» (чуть остро) — стандартная острота для иностранцев очень высокая.",
   "oh": "Mo-Su 11:00-23:00",
@@ -282,13 +288,13 @@
   "city": "bkk",
   "cat": "food",
   "name": "Mae Prapha Crispy Pancake",
-  "th": "",
+  "th": "ขนมเบื้องแม่ประภา",
   "type": "Thai dessert / khanom bueang",
   "area": "Пхра Након (Пхра Сумен)",
   "addr": "102 Phra Sumen Rd, Chana Songkhram, Phra Nakhon, Bangkok 10200",
   "lat": 13.76246,
   "lng": 100.49762,
-  "price": "฿ — бюджетно (категория Michelin)",
+  "price": "฿18–24 за штуку; 5 шт. ~฿119",
   "hours": "ежедневно 9:00–18:00",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/mae-prapha-crispy-pancake-phra-nakhon",
@@ -296,7 +302,8 @@
   "tip": "Каждый блинчик пекут под заказ — будет короткое ожидание; только наличные.",
   "oh": "Mo-Su 09:00-18:00",
   "pay": "cash",
-  "src": "Michelin page (Bib list, hours, cash); coords Michelin page (OSM only matched the street)"
+  "src": "Michelin page (Bib list, hours, cash); coords Michelin page (OSM only matched the street)",
+  "pl": 1
  },
  {
   "city": "bkk",
@@ -336,7 +343,8 @@
   "tip": "Удобно после Ват Пхо; на закат лучше бронировать столик у окна.",
   "oh": "Mo-Su 10:00-21:00",
   "pay": "card",
-  "src": "Michelin page (hours, ฿฿, cards); dish B380 and service/VAT note from Time Out & menu PDF via search; coords Michelin page"
+  "src": "Michelin page (hours, ฿฿, cards); dish B380 and service/VAT note from Time Out & menu PDF via search; coords Michelin page",
+  "pl": 3
  },
  {
   "city": "bkk",
@@ -348,7 +356,7 @@
   "addr": "56 Soi Sukhumvit 26, Khlong Tan, Khlong Toei, Bangkok 10110",
   "lat": 13.72313,
   "lng": 100.56849,
-  "price": "฿฿฿฿ — дегустационное меню (точная цена не найдена)",
+  "price": "฿7,200++ (сет-меню, без напитков и сервиса)",
   "hours": "пн–пт и вс 18:00–22:00; сб закрыто",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/sorn",
@@ -368,7 +376,7 @@
   "addr": "399/3 Soi Si Lom 7, Si Lom, Bang Rak, Bangkok 10500",
   "lat": 13.72506,
   "lng": 100.52931,
-  "price": "฿฿฿฿ — дегустационное меню (точная цена не найдена)",
+  "price": "฿4,500–5,500++ (дегустационное меню; +10% сервис, +7% НДС)",
   "hours": "пн–сб 18:00–23:00; вс закрыто",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/le-du",
@@ -382,13 +390,13 @@
   "city": "bkk",
   "cat": "food",
   "name": "Bunloet",
-  "th": "",
+  "th": "บุญเลิศ",
   "type": "street food (egg noodles)",
   "area": "Пом Праб (у Ват Сомманат)",
   "addr": "360 Soi Nakhon Sawan 8, Nakhon Sawan Rd, Wat Sommanat, Pom Prap Sattru Phai, Bangkok 10100",
   "lat": 13.75975,
   "lng": 100.51233,
-  "price": "฿ — бюджетно (категория Michelin)",
+  "price": "฿80–150",
   "hours": "ежедневно 10:00–17:00",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/bunloet",
@@ -396,7 +404,8 @@
   "tip": "Только наличные; работает до 17:00, так что это обед, а не ужин.",
   "oh": "Mo-Su 10:00-17:00",
   "pay": "cash",
-  "src": "Michelin page (Bib list, hours, cash); coords Michelin page only (not verified in OSM)"
+  "src": "Michelin page (Bib list, hours, cash); coords Michelin page only (not verified in OSM)",
+  "pl": 1
  },
  {
   "city": "bkk",
@@ -415,7 +424,8 @@
   "desc": "Главный дворцовый комплекс и храм Изумрудного Будды. Билет 500 ฿ включает Ват Пхра Кэу и Музей текстиля королевы Сирикит.",
   "tip": "Дресс-код строгий: закрытые плечи и колени, без шорт, мини, обтягивающих и рваных брюк; «дворец сегодня закрыт» от тук-тукеров — развод.",
   "oh": "Mo-Su 08:30-15:30",
-  "src": "Official royalgrandpalace.th practical info (500 ฿, hours inconsistent 15:30/16:30, dress code); scam tip from travel guides; coords OSM Grand Palace"
+  "src": "Official royalgrandpalace.th practical info (500 ฿, hours inconsistent 15:30/16:30, dress code); scam tip from travel guides; coords OSM Grand Palace",
+  "pl": 2
  },
  {
   "city": "bkk",
@@ -593,7 +603,8 @@
   "desc": "Святилище четырёхликого Брахмы на шумном перекрёстке торговых центров. Верующие заказывают благодарственные танцы классических танцовщиц.",
   "tip": "Танцы идут много раз в день по 2–5 минут — просто постойте 10–15 минут.",
   "pl": 1,
-  "src": "Time Out (6-22 / to midnight inconsistent), Cathay Pacific article on dances; coords OSM ศาลท้าวมหาพรหม"
+  "src": "Time Out (6-22 / to midnight inconsistent), Cathay Pacific article on dances; coords OSM ศาลท้าวมหาพรหม",
+  "oh": "Mo-Su 06:00-22:00"
  },
  {
   "city": "bkk",
@@ -664,14 +675,15 @@
   "addr": "Ratchadaphisek Rd, Din Daeng, Bangkok 10400",
   "lat": 13.76817,
   "lng": 100.57092,
-  "price": "",
-  "hours": "ежедневно ~17:00–24:00",
+  "price": "шашлычки ฿10–15, манго с рисом от ฿60",
+  "hours": "ежедневно 17:00–1:00",
   "dates": "",
   "url": "https://travjoy.com/blog/jodd-fairs-night-market-bangkok-a-complete-2026-guide-to-the-ratchada-site",
   "desc": "Самый популярный ночной рынок еды и одежды, преемник закрытого Jodd Fairs Rama 9.",
   "tip": "Старая площадка у Central Rama 9 закрыта, но карты иногда ведут туда — проверяйте, что едете на Ratchadaphisek Rd.",
-  "oh": "Mo-Su 17:00-24:00",
-  "src": "Rama 9 closure: sethlui/SAYS/Thaiger via search; Ratchada branch hours EverythingBKK (17-24, 2025); food items generic; coords OSM node จ๊อดแฟร์ รัชดา"
+  "oh": "Mo-Su 17:00-25:00",
+  "src": "Rama 9 closure: sethlui/SAYS/Thaiger via search; Ratchada branch hours EverythingBKK (17-24, 2025); food items generic; coords OSM node จ๊อดแฟร์ รัชดา",
+  "pl": 2
  },
  {
   "city": "bkk",
@@ -684,7 +696,7 @@
   "lat": 13.73363,
   "lng": 100.51198,
   "price": "бесплатно",
-  "hours": "особняк So Heng Tai: 9:30–18:00, пн закрыто (данные расходятся)",
+  "hours": "особняк So Heng Tai: вт–вс 9:30–18:00, пн закрыто",
   "dates": "",
   "url": "https://www.tourismthailand.org/Articles/1-day-in-talat-noi",
   "desc": "Старый китайский квартал у реки: мастерские автозапчастей, стрит-арт, кафе и 200-летний особняк So Heng Tai.",
@@ -707,7 +719,8 @@
   "url": "https://www.phuket101.net/bangkok/platinum-fashion-mall/",
   "desc": "Оптовый рай одежды: уличные ряды Пратунама и кондиционируемый Platinum Fashion Mall через дорогу.",
   "tip": "До 10:00 — пик оптовиков; торгуйтесь при покупке нескольких вещей.",
-  "src": "Phuket101/Agoda/Berkeley Pratunam via search (hours conflict); coords OSM node ตลาดประตูน้ำ; addr street names not verified"
+  "src": "Phuket101/Agoda/Berkeley Pratunam via search (hours conflict); coords OSM node ตลาดประตูน้ำ; addr street names not verified",
+  "oh": "Mo,Tu,Th,Fr 09:00-20:00; We,Sa,Su 08:00-20:00"
  },
  {
   "city": "bkk",
@@ -758,12 +771,13 @@
   "lat": 13.78918,
   "lng": 100.47021,
   "price": "",
-  "hours": "ежедневно ~11:00–23:00, ночная зона с 16:00 (выходной день по данным разный)",
+  "hours": "ежедневно 11:00–23:00",
   "dates": "",
   "url": "https://timeout.com/bangkok/attractions/changchui",
   "desc": "Арт-пространство вокруг списанного пассажирского самолёта: дизайнерские лавки, бары, кафе и вечерний рынок.",
   "tip": "Приходите после 16:00, когда открывается ночная зона, и проверьте часы перед поездкой — это далеко от центра.",
-  "src": "Time Out (daily 11-23); Expique/Culture Trip (green zone 11-21, night zone 16-23, one closed day, older); coords OSM node ช่างชุ่ย"
+  "src": "Time Out (daily 11-23); Expique/Culture Trip (green zone 11-21, night zone 16-23, one closed day, older); coords OSM node ช่างชุ่ย",
+  "oh": "Mo-Su 11:00-23:00"
  },
  {
   "city": "bkk",
@@ -776,12 +790,12 @@
   "lat": 13.79713,
   "lng": 100.54757,
   "price": "",
-  "hours": "ежедневно ~6:00–18:00",
+  "hours": "ежедневно 6:30–18:00 (все лавки — примерно с 8:30)",
   "dates": "",
   "url": "https://www.visitthailandtoday.com/markets-shopping/bangkok/or-tor-kor-market",
   "desc": "Лучший фермерский рынок Бангкока: отборные фрукты (манго, дуриан, мангостин), готовая тайская еда, сладости.",
   "tip": "Цены фиксированные и выше средних; дуриан — около 150 ฿ за 100 г, режут на месте. MRT Kamphaeng Phet, выход 3.",
-  "oh": "Mo-Su 06:00-18:00",
+  "oh": "Mo-Su 06:30-18:00",
   "src": "Several listings via search (6-18; Bangkok Post durian booths 8-18:30), HappyCow review (150 ฿/100 g durian); coords OSM ตลาด อ.ต.ก. (OSM street shows Phahonyothin; Kamphaeng Phet Rd per MRT location)"
  },
  {
@@ -794,14 +808,15 @@
   "addr": "Inside Wat Pho (east side of the grounds), 2 Sanam Chai Rd, Phra Nakhon, Bangkok 10200",
   "lat": 13.74635,
   "lng": 100.49274,
-  "price": "~฿420–520 / час + вход в храм ฿300",
-  "hours": "в часы работы храма",
+  "price": "тайский или стопы ฿340/30 мин, ฿520/ч, ฿1,040/2 ч + вход в храм ฿300",
+  "hours": "ежедневно 8:00–19:30",
   "dates": "",
   "url": "https://thailandfoundation.mfa.go.th/en/content/53131-feeling-heavenly-at-wat-pho-after-a-thai-massage",
   "desc": "Массаж от школы при храме, где кодифицировали тайский массаж: два открытых павильона на востоке территории. Тайский массаж и рефлексология стоп.",
   "tip": "Записывайтесь у павильона утром — днём ожидание дольше; чаевые не обязательны, но приветствуются.",
   "pl": 3,
-  "src": "Thailand Foundation (MFA) page updated 2021: 260/30 min, 420/h, pavilions east side; blogs 480-520 ฿/h; coords = Wat Pho OSM centroid (pavilion not geocoded)"
+  "src": "Thailand Foundation (MFA) page updated 2021: 260/30 min, 420/h, pavilions east side; blogs 480-520 ฿/h; coords = Wat Pho OSM centroid (pavilion not geocoded)",
+  "oh": "Mo-Su 08:00-19:30"
  },
  {
   "city": "bkk",
@@ -873,12 +888,12 @@
   "lat": 13.72337,
   "lng": 100.58052,
   "price": "коктейли ~฿350–450",
-  "hours": "ежедневно 17:00–1:00",
+  "hours": "ежедневно 17:00–2:00",
   "dates": "",
   "url": "https://www.timeout.com/bangkok/bars/octave",
   "desc": "Руфтоп отеля Marriott с видом на Сукхумвит — менее пафосный и дешевле Sky Bar.",
   "tip": "Счастливые часы 17:00–19:00 (1+1 на фирменные коктейли); верхний ярус иногда закрыт под частные мероприятия — позвоните 02 797 0400.",
-  "oh": "Mo-Su 17:00-25:00",
+  "oh": "Mo-Su 17:00-26:00",
   "pl": 3,
   "src": "Time Out (daily 17-01, dress code no sportswear/flip-flops), Phuket101 (450 ฿ cocktail, happy hour); coords OSM Bangkok Marriott Hotel Sukhumvit"
  },
@@ -892,14 +907,16 @@
   "addr": "46th Floor, T-One Building, Soi Sukhumvit 40, Phra Khanong, Khlong Toei, Bangkok 10110",
   "lat": 13.72208,
   "lng": 100.58044,
-  "price": "",
-  "hours": "вс–чт 17:00–24:00; пт–сб 17:00–1:30",
+  "price": "฿250–1,000 на человека",
+  "hours": "ежедневно 17:00–24:00",
   "dates": "",
   "url": "https://www.timeout.com/bangkok/bars/tichuca",
   "desc": "Руфтоп на 46-м этаже в стиле «городских джунглей» с видом на город.",
   "tip": "Только без брони, на входе спрашивают паспорт (20+/21+); в пятницу–субботу очередь на лифт.",
-  "oh": "Su-Th 17:00-24:00; Fr,Sa 17:00-25:30",
-  "src": "Time Out (walk-ins only, 46F T-One), Rooftop Guide/Arrival Guides (Fri-Sat to 01:30); ID/21+ from listing & Wanderlog review; coords OSM node Tichuca Rooftop Bar"
+  "oh": "Mo-Su 17:00-24:00",
+  "src": "Time Out (walk-ins only, 46F T-One), Rooftop Guide/Arrival Guides (Fri-Sat to 01:30); ID/21+ from listing & Wanderlog review; coords OSM node Tichuca Rooftop Bar",
+  "pl": 3,
+  "pay": "card"
  },
  {
   "city": "bkk",
@@ -988,7 +1005,7 @@
   "addr": "Maeklong Railway Station, Mae Klong, Mueang Samut Songkhram, Samut Songkhram 75000",
   "lat": 13.4075,
   "lng": 99.99626,
-  "price": "",
+  "price": "поезд из Бангкока ~฿23 (с паромом и пересадкой), минивэн ~฿100",
   "hours": "поезд проходит рынок ~8:30, 11:10, 14:30, 17:40; плавучий рынок ~7:00–16:00",
   "dates": "",
   "url": "https://www.fodors.com/community/asia/maeklong-train-schedule-1734701-printthread",

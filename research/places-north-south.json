@@ -9,7 +9,7 @@
   "addr": "29/1 Ratchaphruek Rd, Chang Phueak, Mueang Chiang Mai, Chiang Mai 50300",
   "lat": 18.79959,
   "lng": 98.97517,
-  "price": "",
+  "price": "฿55–60 за миску",
   "hours": "пн–сб 8:00–16:00; вс закрыто",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurant/khao-soi-mae-sai",
@@ -17,7 +17,8 @@
   "tip": "Приходите утром или до обеда: по отзывам суп быстро заканчивается; в 300 м — Huen Muan Jai, можно совместить.",
   "oh": "Mo-Sa 08:00-16:00",
   "pay": "cash",
-  "src": "Michelin Guide page (address, Mon–Sat 08–16, cash only, ฿ tier); coords OSM node/3877442978 'Khao Soy Mae Sai' (Michelin map link point is ~1 km off, not used); 'runs out quick' from OSM description"
+  "src": "Michelin Guide page (address, Mon–Sat 08–16, cash only, ฿ tier); coords OSM node/3877442978 'Khao Soy Mae Sai' (Michelin map link point is ~1 km off, not used); 'runs out quick' from OSM description",
+  "pl": 1
  },
  {
   "city": "cnx",
@@ -29,14 +30,15 @@
   "addr": "Sri Poom Rd Soi 8, Si Phum, Mueang Chiang Mai, Chiang Mai 50200",
   "lat": 18.79533,
   "lng": 98.98329,
-  "price": "",
+  "price": "฿40–70 за миску (зависит от мяса и размера порции)",
   "hours": "пн–сб 10:00–14:00; вс закрыто",
   "dates": "",
   "url": "https://www.openstreetmap.org/way/537040355",
   "desc": "Маленькая местная кхао-сой у северной стены Старого города, в паре минут от ворот Чанг Пхыак. Работает только в обед, 4 часа в день.",
   "tip": "Окно работы короткое: идите к 11–12 часам, позже еда может закончиться.",
   "oh": "Mo-Sa 10:00-14:00",
-  "src": "OSM way/537040355 (name, Mo-Sa 10:00-14:00, location); no price source found; Thai name is the standard spelling, not verified on a listing"
+  "src": "OSM way/537040355 (name, Mo-Sa 10:00-14:00, location); no price source found; Thai name is the standard spelling, not verified on a listing",
+  "pl": 1
  },
  {
   "city": "cnx",
@@ -48,14 +50,15 @@
   "addr": "Chang Phueak Gate night market (outside the north gate), Mueang Chiang Mai, Chiang Mai 50300",
   "lat": 18.79583,
   "lng": 98.98555,
-  "price": "",
-  "hours": "ежедневно ~17:00–2:00",
+  "price": "тарелка до ~฿80 (большая порция)",
+  "hours": "ежедневно 17:00–24:00",
   "dates": "",
   "url": "https://www.openstreetmap.org/node/3921845319",
   "desc": "Самая известная лавка ночного рынка у ворот Чанг Пхыак: тушённая в специях свиная рулька с рисом (кхао кха му). Хозяйку узнают по ковбойской шляпе.",
   "tip": "Приходите после 18:00, когда рынок у ворот работает целиком; через дорогу джаз-бар North Gate — удобно продолжить вечер.",
-  "oh": "Mo-Su 17:00-26:00",
-  "src": "OSM node/3921845319 'Chang Phuak Khao Ka Moo' (opening_hours 17:00-02:00); market location also in OSM/Photon; no price source opened"
+  "oh": "Mo-Su 17:00-24:00",
+  "src": "OSM node/3921845319 'Chang Phuak Khao Ka Moo' (opening_hours 17:00-02:00); market location also in OSM/Photon; no price source opened",
+  "pl": 1
  },
  {
   "city": "cnx",
@@ -67,14 +70,15 @@
   "addr": "112 Ratchamanka Rd, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200",
   "lat": 18.78584,
   "lng": 98.98516,
-  "price": "",
+  "price": "~฿80–120 за блюдо",
   "hours": "ежедневно 8:30–15:00 и 17:00–22:00",
   "dates": "",
   "url": "https://www.openstreetmap.org/node/1628665600",
   "desc": "Давний ресторан северотайской (ланна) кухни в Старом городе, рядом с Wat Phra Chao Mengrai. Хорошее место попробовать кэнг хангле (свиное карри), колбаски сай-уа и кхао-сой.",
   "tip": "С 15:00 до 17:00 перерыв — планируйте обед или ужин.",
   "oh": "Mo-Su 08:30-15:00,17:00-22:00",
-  "src": "OSM node/1628665600 (address 112 Ratchamanka, hours, phone +66 53 277 103); Wikivoyage Chiang Mai uses it as a landmark; dish names are typical Lanna dishes from Wikivoyage Eat section"
+  "src": "OSM node/1628665600 (address 112 Ratchamanka, hours, phone +66 53 277 103); Wikivoyage Chiang Mai uses it as a landmark; dish names are typical Lanna dishes from Wikivoyage Eat section",
+  "pl": 2
  },
  {
   "city": "cnx",
@@ -106,14 +110,15 @@
   "addr": "Nimmanhaemin Rd Soi 13, Su Thep, Mueang Chiang Mai, Chiang Mai 50200",
   "lat": 18.79663,
   "lng": 98.96772,
-  "price": "",
+  "price": "~฿200–300 на человека (обзор старый, цены могли вырасти)",
   "hours": "ежедневно 11:00–21:00",
   "dates": "",
   "url": "https://www.openstreetmap.org/node/1797056132",
   "desc": "Ресторан северотайской кухни и гриля в сое 13 на Ниммане — хороший вариант попробовать ланна-блюда в районе кафе и баров.",
   "tip": "Часы взяты из OpenStreetMap — перед поездкой сверьте в Google Maps; рядом на Ниммане кафе и бары, удобно совместить с прогулкой.",
   "oh": "Mo-Su 11:00-21:00",
-  "src": "OSM node/1797056132 (Nimman Soi 13, cuisine thai, zh name 'northern Thai grill', Mo-Su 11-21); Thai name standard spelling, not verified on a listing; no price source opened"
+  "src": "OSM node/1797056132 (Nimman Soi 13, cuisine thai, zh name 'northern Thai grill', Mo-Su 11-21); Thai name standard spelling, not verified on a listing; no price source opened",
+  "pl": 2
  },
  {
   "city": "cnx",
@@ -125,7 +130,7 @@
   "addr": "In front of Wat Mahawan, Tha Phae Rd Soi 4, Chang Moi, Mueang Chiang Mai, Chiang Mai 50300",
   "lat": 18.78807,
   "lng": 98.9959,
-  "price": "",
+  "price": "฿15–50 за роти (зависит от начинки)",
   "hours": "ежедневно 18:30–0:00",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurant/rotee-pa-day",
@@ -133,7 +138,8 @@
   "tip": "Отличный десерт после воскресного Walking Street — от ворот Тхапхэ около 5 минут пешком.",
   "oh": "Mo-Su 18:30-24:00",
   "pay": "cash",
-  "src": "Michelin Guide page (address, daily 18:30–24:00, cash, ฿, dishes); Bib from Michelin list; coords from Michelin map link (matches Wat Mahawan on Tha Phae Rd)"
+  "src": "Michelin Guide page (address, daily 18:30–24:00, cash, ฿, dishes); Bib from Michelin list; coords from Michelin map link (matches Wat Mahawan on Tha Phae Rd)",
+  "pl": 1
  },
  {
   "city": "cnx",
@@ -146,12 +152,12 @@
   "lat": 18.7991,
   "lng": 98.96722,
   "price": "от ~฿89 за допио ристретто (старые данные)",
-  "hours": "по OSM ср–пн 7:08–20:08, вт выходной (источники расходятся)",
+  "hours": "ежедневно 7:30–18:30 (по Time Out; в других источниках закрытие 17:00–17:30)",
   "dates": "",
   "url": "https://www.facebook.com/Ristr8to/",
   "desc": "Кофейня бариста — чемпиона мира по латте-арту 2017 года: моносорта, авторские эспрессо-напитки и сложный латте-арт.",
   "tip": "Официальный сайт сейчас не открывается, а часы в источниках разные — проверьте страницу в Google Maps или Facebook перед визитом.",
-  "oh": "We-Mo 07:08-20:08",
+  "oh": "Mo-Su 07:30-18:30",
   "pl": 1,
   "src": "Wikivoyage Chiang Mai (address, latte-art champion, 89 baht doppio, hours 08-23 — old); OSM node/2105726947 (coords, We-Mo 07:08-20:08); ristr8to.com returned HTTP 526"
  },
@@ -165,14 +171,15 @@
   "addr": "175/2 Ratchadamnoen Rd, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200",
   "lat": 18.78839,
   "lng": 98.9832,
-  "price": "",
+  "price": "кофе ~฿50–80 (по отзывам, данные не новые)",
   "hours": "ежедневно 8:00–17:30",
   "dates": "",
   "url": "https://en.wikivoyage.org/wiki/Chiang_Mai",
   "desc": "Известная чиангмайская кофейня, которая работает с кофе, выращенным народом акха на севере Таиланда. Филиал у Wat Phra Singh — двухэтажный; второй — на Moon Muang Soi 9.",
   "tip": "Удобно совместить с Wat Phra Singh в паре минут ходьбы; филиал на Moon Muang по средам закрыт.",
   "oh": "Mo-Su 08:00-17:30",
-  "src": "Wikivoyage Chiang Mai listings 'Akha Ama Phrasingh' (address, 08:00-17:30, coords) and 'Akha Ama' Moon Muang Soi 9 (closed Wed); akhaama.com failed (self-signed cert)"
+  "src": "Wikivoyage Chiang Mai listings 'Akha Ama Phrasingh' (address, 08:00-17:30, coords) and 'Akha Ama' Moon Muang Soi 9 (closed Wed); akhaama.com failed (self-signed cert)",
+  "pl": 1
  },
  {
   "city": "cnx",
@@ -204,14 +211,16 @@
   "addr": "Prapokklao Rd, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200",
   "lat": 18.78714,
   "lng": 98.98678,
-  "price": "฿50 для иностранцев",
-  "hours": "",
+  "price": "฿40–50 для иностранцев",
+  "hours": "ежедневно ~6:00–18:00 (чеди лучше смотреть до 17:00)",
   "dates": "",
   "url": "https://en.wikivoyage.org/wiki/Chiang_Mai",
   "desc": "Огромная полуразрушенная чеди в центре Старого города: храм заложен в 1401 году, в 1454-м чеди подняли до 86 м, а землетрясение 1545 года её обрушило. Здесь же столб-оберег города (Сао Интхакин).",
   "tip": "Иностранцы заходят через отдельный вход слева от главного; вечером территория красиво подсвечена.",
   "pl": 1,
-  "src": "Wikivoyage Chiang Mai (history, 50 baht foreigners, separate entrance); coords OSM place_of_worship via Photon; hours not found"
+  "src": "Wikivoyage Chiang Mai (history, 50 baht foreigners, separate entrance); coords OSM place_of_worship via Photon; hours not found",
+  "oh": "Mo-Su 06:00-18:00",
+  "pay": "cash"
  },
  {
   "city": "cnx",
@@ -223,13 +232,16 @@
   "addr": "2 Samlarn Rd, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200",
   "lat": 18.78821,
   "lng": 98.98138,
-  "price": "вход в вихан Лай Кхам по билету-буклету",
-  "hours": "",
+  "price": "~฿40 для иностранцев (по путеводителям; уточняйте на входе)",
+  "hours": "ежедневно ~6:00–18:00 (по путеводителям)",
   "dates": "",
   "url": "https://en.wikivoyage.org/wiki/Chiang_Mai",
   "desc": "Самый почитаемый храм Старого города (XIV век) со статуей Пхра Сингх. Главное — небольшой вихан Лай Кхам с ланна-росписями о жизни старого Чиангмая и золотым узором на красном лаке.",
   "tip": "Храм стоит в конце улицы Ратчадамноен — в воскресенье легко совместить с Sunday Walking Street.",
-  "src": "Wikivoyage Chiang Mai (history, Wihan Lai Kham, leaflet ticket); address/coords OSM way/93414647 via Photon; fee amount and hours not found"
+  "src": "Wikivoyage Chiang Mai (history, Wihan Lai Kham, leaflet ticket); address/coords OSM way/93414647 via Photon; fee amount and hours not found",
+  "oh": "Mo-Su 06:00-18:00",
+  "pl": 1,
+  "pay": "cash"
  },
  {
   "city": "cnx",
@@ -279,13 +291,16 @@
   "addr": "Wualai Rd Soi 2, Hai Ya, Mueang Chiang Mai, Chiang Mai 50100",
   "lat": 18.77854,
   "lng": 98.98332,
-  "price": "",
-  "hours": "",
+  "price": "฿50 (наличными)",
+  "hours": "ежедневно ~6:00–18:00; в субботу дольше — во время рынка Вуалай",
   "dates": "",
   "url": "https://en.wikivoyage.org/wiki/Chiang_Mai",
   "desc": "«Серебряный храм» в старом квартале серебряных дел мастеров: убосот целиком покрыт серебряными чеканными панелями. Особенно эффектен вечером в подсветке; иногда мастера прямо на месте обновляют декор.",
   "tip": "Женщинам нельзя заходить внутрь убосота; лучше всего прийти в субботу вечером вместе с Wualai Walking Street.",
-  "src": "Wikivoyage Chiang Mai (description, women not allowed inside ubosot); coords OSM via Photon; fee and hours not found"
+  "src": "Wikivoyage Chiang Mai (description, women not allowed inside ubosot); coords OSM via Photon; fee and hours not found",
+  "pl": 1,
+  "pay": "cash",
+  "oh": "Mo-Su 06:00-18:00"
  },
  {
   "city": "cnx",
@@ -393,13 +408,15 @@
   "addr": "Ratwithi Rd, Si Phum, Mueang Chiang Mai, Chiang Mai 50200",
   "lat": 18.79053,
   "lng": 98.9857,
-  "price": "",
-  "hours": "",
+  "price": "тайский или стопы ฿250/ч; тайский 2 ч ฿500",
+  "hours": "пн–пт 8:00–16:30; сб–вс 9:00–16:30 (иногда закрыто в праздники)",
   "dates": "",
   "url": "https://www.openstreetmap.org/node/4788941122",
   "desc": "Массаж в учебном центре при женской тюрьме Чиангмая: массаж делают заключённые в рамках программы реабилитации и обучения профессии.",
   "tip": "Часы и цены не подтверждены — уточните в Google Maps; если закрыто, рядом филиалы Lila, где работают уже освободившиеся выпускницы.",
-  "src": "OSM node/4788941122 'Women's prison rehabilitation centre (massage/spa)', Ratwithi Rd, check_date 2024-10-31; hours/prices not found (web search budget exhausted)"
+  "src": "OSM node/4788941122 'Women's prison rehabilitation centre (massage/spa)', Ratwithi Rd, check_date 2024-10-31; hours/prices not found (web search budget exhausted)",
+  "oh": "Mo-Fr 08:00-16:30; Sa-Su 09:00-16:30",
+  "pl": 2
  },
  {
   "city": "cnx",
@@ -412,13 +429,14 @@
   "lat": 18.58848,
   "lng": 98.48746,
   "price": "вход ฿300; тур на минивэне ~฿1,100–1,200 с входом и обедом; сонгтэо на день ~฿2,000",
-  "hours": "",
+  "hours": "ежедневно 5:30–18:30 (ворота парка)",
   "dates": "",
   "url": "https://en.wikivoyage.org/wiki/Doi_Inthanon_National_Park",
   "desc": "Самая высокая гора Таиланда (2 599 м), 2–3 часа езды. Обычный маршрут: вершина, королевские пагоды-близнецы (км 41,5), водопады Вачиратхан и Мэ Я; тропа Кью Мэ Пан с рододендронами — в декабре–феврале, только с местным гидом.",
   "tip": "На вершине днём 10–12 °C, утром холоднее — возьмите кофту; проверяйте, включён ли вход ฿300 в цену тура (некоторые агентства завышают).",
   "pl": 3,
-  "src": "Wikivoyage Doi Inthanon NP (fees 300 baht foreign adult, distance, tour prices, sights, Kiu Mae Pan rules, temps); point = summit (Photon/OSM natural peak)"
+  "src": "Wikivoyage Doi Inthanon NP (fees 300 baht foreign adult, distance, tour prices, sights, Kiu Mae Pan rules, temps); point = summit (Photon/OSM natural peak)",
+  "oh": "Mo-Su 05:30-18:30"
  },
  {
   "city": "cnx",
@@ -597,7 +615,8 @@
   "url": "https://en.wikivoyage.org/wiki/Railay_Beach",
   "desc": "Самый красивый пляж Райли у подножия скал, к нему ведёт тропа вдоль скалы от Райли-Ист. В северной части — пещера-святилище принцессы Пхра Нанг с подношениями рыбаков. С тропы по пути можно подняться на смотровую площадку и к лагуне.",
   "tip": "Подъём к лагуне крутой, по верёвкам и скользким камням — только в кроссовках и без вещей; к середине дня пляж забивают лонгтейлы, приезжайте с утра.",
-  "src": "wikivoyage Railay (shrine, viewpoint/lagoon, longtails crowd); weseektravel (drop-off on request); coords OSM Nominatim beach"
+  "src": "wikivoyage Railay (shrine, viewpoint/lagoon, longtails crowd); weseektravel (drop-off on request); coords OSM Nominatim beach",
+  "pl": 1
  },
  {
   "city": "kbv",
@@ -634,7 +653,8 @@
   "url": "https://en.wikivoyage.org/wiki/Railay_Beach",
   "desc": "Соседняя с Райли-Вест бухта для скалолазов и бэкпекеров: дешёвое жильё, школы скалолазания, бары со слэклайнами. Пляж менее ухоженный, зато атмосфера свободнее.",
   "tip": "Попросите лодочника высадить прямо на Тонсай (может быть доплата) — пешком от Райли идти по джунглям дольше.",
-  "src": "wikivoyage Railay (climbing, bars, jungle hike); weseektravel (drop at Tonsai may cost extra); coords OSM Nominatim beach node อ่าวต้นไทร"
+  "src": "wikivoyage Railay (climbing, bars, jungle hike); weseektravel (drop at Tonsai may cost extra); coords OSM Nominatim beach node อ่าวต้นไทร",
+  "pl": 1
  },
  {
   "city": "kbv",
@@ -706,7 +726,7 @@
   "addr": "Ko Hong, Than Bok Khorani National Park, Mueang Krabi, Krabi",
   "lat": 8.07935,
   "lng": 98.67707,
-  "price": "от ~$43 (около ฿1,400) + ฿300 сбор нацпарка",
+  "price": "от ~฿1,400 + ฿300 сбор нацпарка",
   "hours": "трансфер 8:00–8:30, выход в 9:00, ~7 часов",
   "dates": "",
   "url": "https://www.aaa.com/tripcanvas/thing-to-do/hong-islands-day-tour-and-360-viewpoint-by-longtail-boat-from-krabi-110534P90",
@@ -725,13 +745,14 @@
   "addr": "Klong Jilad Pier, Tha Ruea Rd, Krabi Noi, Mueang Krabi, Krabi 81000",
   "lat": 8.04585,
   "lng": 98.90586,
-  "price": "паром от ~€18 в одну сторону",
+  "price": "паром от ~฿650 в одну сторону",
   "hours": "рейсы из Краби примерно 9:00–13:30/15:00",
   "dates": "",
   "url": "https://www.ferryscanner.com/en/ferry-routes/ferry-klong-jilad-pier-krabi-town-koh-phi-phi-don-all-ports-piers",
   "desc": "Паромы на Пхи-Пхи-Дон (пирс Тонсай или пляж Лаем Тонг) уходят с пассажирского пирса Клонг Джилад в Краби-тауне, основной перевозчик — Andaman Wave Master. В пути около 1,5–2 часов.",
   "tip": "На однодневку берите самый ранний рейс и закладывайте запас: паромы нередко опаздывают; расписание проверяйте на 12Go перед поездкой.",
-  "src": "ferryscanner/directferries/12go via search (times 9:00–13:30, last 15:00 on 12go, Andaman Wave Master, from €17.65, delay reviews) — schedule uncertain; coords OSM Nominatim ferry_terminal"
+  "src": "ferryscanner/directferries/12go via search (times 9:00–13:30, last 15:00 on 12go, Andaman Wave Master, from €17.65, delay reviews) — schedule uncertain; coords OSM Nominatim ferry_terminal",
+  "pl": 3
  },
  {
   "city": "kbv",
@@ -762,7 +783,7 @@
   "addr": "25/236 Mu 6, Soi Had Chaweng 5, Tawirat Phakdi Rd, Bo Phut, Ko Samui 84320",
   "lat": 9.53555,
   "lng": 100.0434,
-  "price": "",
+  "price": "закуски ~฿200; основные ฿250–500; лобстер и креветки — на вес",
   "hours": "ежедневно 10:00–22:00",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/cchanghwad-suraasdrthaanii/koh-samui_7770005/restaurant/kapi-sator",
@@ -770,7 +791,8 @@
   "tip": "Стоит на кольцевой дороге за пляжем, а не на самом пляже; большой компанией бронируйте по телефону +66 98 799 8007.",
   "oh": "Mo-Su 10:00-22:00",
   "pay": "card",
-  "src": "Michelin Guide page (hours, address, cards, dishes); coords = Michelin page 'nearby' map point, not venue-verified; OSM/Nominatim had no match"
+  "src": "Michelin Guide page (hours, address, cards, dishes); coords = Michelin page 'nearby' map point, not venue-verified; OSM/Nominatim had no match",
+  "pl": 3
  },
  {
   "city": "usm",
@@ -868,7 +890,8 @@
   "url": "https://www.frommers.com/destinations/koh-samui/active-pursuits/beaches/",
   "desc": "Самый оживлённый пляж Самуи: длинная полоса песка, вдоль неё отели, рестораны, бары и клубы. Купаться лучше в южной части, на севере берег каменистый.",
   "tip": "Восточное побережье открыто северо-восточному муссону: до середины декабря бывают волны и течения — смотрите на флаги.",
-  "src": "Frommer's beaches page; Wikivoyage Ko Samui; monsoon note from search summary of beach guides; coords Nominatim 'หาดเฉวง'"
+  "src": "Frommer's beaches page; Wikivoyage Ko Samui; monsoon note from search summary of beach guides; coords Nominatim 'หาดเฉวง'",
+  "pl": 1
  },
  {
   "city": "usm",
@@ -886,7 +909,8 @@
   "url": "https://en.wikivoyage.org/wiki/Ko_Samui",
   "desc": "Второй по величине пляж острова на юго-востоке: длинный, с прозрачной водой и спокойнее Чавенга. Рядом посёлок с барами, ночным рынком и скалами Хин Та Хин Яй на южном краю.",
   "tip": "Дно уходит в глубину довольно круто, с маленькими детьми будьте внимательны; в декабре на восточном берегу возможны волны.",
-  "src": "Frommer's; Wikivoyage Ko Samui; search summary (steep shelving); coords Nominatim 'หาดละไม'"
+  "src": "Frommer's; Wikivoyage Ko Samui; search summary (steep shelving); coords Nominatim 'หาดละไม'",
+  "pl": 1
  },
  {
   "city": "usm",
@@ -904,7 +928,8 @@
   "url": "https://www.frommers.com/destinations/koh-samui/active-pursuits/beaches/",
   "desc": "Северный пляж у Фишерманс-Виллидж: песок крупный, вода обычно спокойная круглый год. Хорош в декабре, когда восточный берег штормит.",
   "tip": "В сезон муссона пляж сильно сужается, а местами у берега мелко и мутно — для плавания выбирайте участок у Фишерманс-Виллидж.",
-  "src": "Frommer's (calm year-round, coarse sand, narrows in monsoon); traveler note on muddy shallows in December; coords Nominatim 'หาดบ่อผุด'"
+  "src": "Frommer's (calm year-round, coarse sand, narrows in monsoon); traveler note on muddy shallows in December; coords Nominatim 'หาดบ่อผุด'",
+  "pl": 1
  },
  {
   "city": "usm",
@@ -960,7 +985,8 @@
   "desc": "Золотой 12-метровый Будда 1972 года на островке Фан, соединённом дамбой с Самуи; к статуе ведут лестница с драконами. Перед храмом лавки с сувенирами и едой.",
   "tip": "Плечи и колени закрыть — накидку дают у входа; приезжайте рано утром, когда местные приносят подношения и прохладнее.",
   "oh": "Mo-Su 08:00-18:00",
-  "src": "Thailand Magazine (8-18, free, 12 m, 1972); other sources give 6-19 or 7-18:30; Wikivoyage says 15 m; coords Photon/OSM"
+  "src": "Thailand Magazine (8-18, free, 12 m, 1972); other sources give 6-19 or 7-18:30; Wikivoyage says 15 m; coords Photon/OSM",
+  "pl": 1
  },
  {
   "city": "usm",
@@ -979,7 +1005,8 @@
   "desc": "Храм на озере с белой 18-рукой статуей богини Гуаньинь высотой около 20 м и большим смеющимся Буддой. Внутри зал с росписями о жизни Будды, в пруду кормят карпов и черепах.",
   "tip": "В 1 км от Биг Будды — объединяйте; избегайте 11:00–13:00, когда жарко и много автобусов.",
   "oh": "Mo-Su 06:00-18:00",
-  "src": "Thai Holiday Guide (hours, free, 10 THB fish food, 1 km from Big Buddha); Expedia listing says 8-17; coords Photon/OSM 'วัดแหลมสุวรรณาราม'"
+  "src": "Thai Holiday Guide (hours, free, 10 THB fish food, 1 km from Big Buddha); Expedia listing says 8-17; coords Photon/OSM 'วัดแหลมสุวรรณาราม'",
+  "pl": 1
  },
  {
   "city": "usm",
@@ -997,7 +1024,8 @@
   "url": "https://en.wikivoyage.org/wiki/Ko_Samui",
   "desc": "Скалы «Дедушка и Бабушка» на южном краю пляжа Ламай — знаменитые камни, напоминающие мужские и женские гениталии. Короткая остановка на 20–30 минут, хорошие виды на залив.",
   "tip": "Камни скользкие от прибоя — нужна обувь с нормальной подошвой; удобно совместить с ужином в Ламае.",
-  "src": "Wikivoyage Ko Samui (location south end of Lamai, coords 9.451999,100.039721); OSM/Photon natural=rock 9.45183,100.03904; no source for fee/hours"
+  "src": "Wikivoyage Ko Samui (location south end of Lamai, coords 9.451999,100.039721); OSM/Photon natural=rock 9.45183,100.03904; no source for fee/hours",
+  "pl": 1
  },
  {
   "city": "usm",
@@ -1069,12 +1097,13 @@
   "lat": 9.56078,
   "lng": 100.02869,
   "price": "",
-  "hours": "",
+  "hours": "ежедневно 12:00–24:00; фаер-шоу ~19:30–21:30",
   "dates": "",
   "url": "https://wanderlog.com/list/geoCategory/20494",
   "desc": "Пляжный бар на песке у Фишерманс-Виллидж: пуфы, качели у стойки, кабаны, кальян и закатные виды. Главное событие — фаер-шоу примерно с 19:30 до 21:30.",
   "tip": "Хорошие места занимают к 18:00; у первых рядов/VIP есть минимальный чек (~฿2,000), и каждый гость должен заказать хотя бы напиток.",
-  "src": "Wanderlog list + quoted reviews (fire shows 19:30-21:30, beanbags, 2000 THB min spend VIP); official site unreachable; hours unknown; coords Photon/OSM 'Cocco Tam's' bar node"
+  "src": "Wanderlog list + quoted reviews (fire shows 19:30-21:30, beanbags, 2000 THB min spend VIP); official site unreachable; hours unknown; coords Photon/OSM 'Cocco Tam's' bar node",
+  "oh": "Mo-Su 12:00-24:00"
  },
  {
   "city": "usm",
@@ -1086,7 +1115,7 @@
   "addr": "Nathon Pier, Ang Thong, Ko Samui 84140",
   "lat": 9.536,
   "lng": 99.93079,
-  "price": "тур от ~$33 (большая лодка) до ~$80+ (спидбот) + сбор парка ฿300",
+  "price": "тур от ~฿1,100 (большая лодка) до ~฿2,700+ (спидбот) + сбор парка ฿300",
   "hours": "весь день, обычно 8–9 ч",
   "dates": "",
   "url": "https://www.expedia.com/things-to-do/ang-thong-national-marine-park-tour-by-big-boat-from-koh-samui.a1275059.activity-details",

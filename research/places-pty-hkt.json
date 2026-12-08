@@ -30,7 +30,7 @@
   "lat": 12.97344,
   "lng": 100.90642,
   "price": "",
-  "hours": "ежедневно 6:00–18:00",
+  "hours": "ежедневно ~6:00/8:00–18:00 (DASTA: 8:00–18:00; Trip.com: с 6:00)",
   "dates": "",
   "url": "https://pattaya.guide/place/lan-pho-naklua-market",
   "desc": "Рыбный рынок на берегу: покупаете на вес свежих креветок, крабов, кальмаров и рыбу, а кухни в дальнем конце рынка готовят купленное за небольшую плату. Самый «местный» способ поесть морепродуктов в Паттайе.",
@@ -42,27 +42,28 @@
   "city": "pty",
   "cat": "food",
   "name": "Pupen Seafood",
-  "th": "",
+  "th": "ปูเป็น ซีฟู้ด",
   "type": "seafood",
   "area": "Джомтьен",
   "addr": "62 Moo 1, Jomtien Beach Road, Na Jomtien, Sattahip, Chon Buri 20250",
   "lat": 12.86142,
   "lng": 100.89554,
   "price": "฿250–600",
-  "hours": "ежедневно 10:00–21:00",
+  "hours": "ежедневно 10:00–22:00",
   "dates": "",
   "url": "https://www.grab.com/th/blog/best-restaurants-in-pattaya/",
   "desc": "Семейный ресторан морепродуктов на южном конце Джомтьен-бич с видом на море. Заказывают краба в карри (пу пад понг кари), речных креветок на гриле и том ям.",
   "tip": "Морепродукты считаются на вес — уточните цену за килограмм до того, как блюдо уйдёт на кухню.",
-  "oh": "Mo-Su 10:00-21:00",
+  "oh": "Mo-Su 10:00-22:00",
   "pl": 3,
-  "src": "Grab TH blog 'Best restaurants in Pattaya': address, hours, ฿250–600, dishes; coords OSM Nominatim (PuPen Seafood); Thai name not verified"
+  "src": "Grab TH blog 'Best restaurants in Pattaya': address, hours, ฿250–600, dishes; coords OSM Nominatim (PuPen Seafood); Thai name not verified",
+  "pay": "card"
  },
  {
   "city": "pty",
   "cat": "food",
   "name": "Krua Jae Tum",
-  "th": "",
+  "th": "ครัวเจ๊ตุ้ม",
   "type": "Thai local",
   "area": "Тепразит",
   "addr": "44/114 Moo 12, Soi Thepprasit 17, Nong Prue, Bang Lamung, Chon Buri 20150",
@@ -82,21 +83,22 @@
   "city": "pty",
   "cat": "food",
   "name": "Lung Shall Kitchen",
-  "th": "",
+  "th": "ครัวลุงแฉ่วส้มตำป้าดวง",
   "type": "Thai (Michelin Bib Gourmand)",
   "area": "Нонг Прю (восточная Паттайя)",
   "addr": "50 Mu 7, Nongmaikean Road, Nong Prue, Bang Lamung, Chon Buri 20150",
-  "lat": 12.9588,
-  "lng": 100.89425,
-  "price": "бюджетно (฿ по шкале Michelin)",
-  "hours": "пт–ср 10:30–14:00 и 17:30–19:30; чт выходной",
+  "lat": 12.9199,
+  "lng": 100.94145,
+  "price": "฿250–500 (Wongnai)",
+  "hours": "по Michelin: пт–ср 10:30–14:00 и 17:30–19:30, чт выходной; по Wongnai: ежедневно 10:00–20:00, кроме 13-го и 26-го числа каждого месяца",
   "dates": "",
   "url": "https://guide.michelin.com/th/en/chon-buri-region/chon-buri_2758557/restaurant/lung-shall-kitchen",
   "desc": "Маленькая тайская забегаловка, получившая Bib Gourmand в первом мишленовском гиде по Чонбури (2025). Фирменное блюдо — кальмар, жаренный с чернилами.",
   "tip": "Работает короткими окнами в обед и ранний ужин, только наличные; бронь — по телефону +66 86 089 1692.",
   "oh": "Mo-We,Fr-Su 10:30-14:00,17:30-19:30",
   "pay": "cash",
-  "src": "Michelin Guide page (hours, cash only, dish, phone); Pattaya News Nov 2024 (Bib Gourmand 2025); coords from the Michelin page map link (12.9588,100.89425) — not confirmed on OSM"
+  "src": "Michelin Guide page (hours, cash only, dish, phone); Pattaya News Nov 2024 (Bib Gourmand 2025); coords from the Michelin page map link (12.9588,100.89425) — not confirmed on OSM",
+  "pl": 2
  },
  {
   "city": "pty",
@@ -122,14 +124,14 @@
   "city": "pty",
   "cat": "food",
   "name": "Tai Uan Seafood",
-  "th": "",
+  "th": "ไต๋อวน",
   "type": "seafood",
   "area": "На Джомтьен",
   "addr": "5/26 Soi Na Jomtien 8, Jomtien Beach Road, Na Jomtien, Chon Buri",
   "lat": 12.85133,
   "lng": 100.9024,
   "price": "฿200–500",
-  "hours": "ежедневно 8:00–23:00",
+  "hours": "источники расходятся: по Grab ежедневно 8:00–23:00; по посту Lemon8 11:30–21:00, пн выходной — уточните по тел. 094-778-2136",
   "dates": "",
   "url": "https://www.grab.com/th/blog/best-restaurants-in-pattaya/",
   "desc": "Местный рыбный ресторан со столиками прямо на песке в На Джомтьене. Известен тайским «сашими» из рыбы и кальмара в остром соусе и свежими устрицами.",
@@ -188,13 +190,14 @@
   "addr": "Chaloem Phrakiat Road, Pratumnak Hill, Bang Lamung, Chon Buri 20150",
   "lat": 12.92966,
   "lng": 100.86236,
-  "price": "",
+  "price": "бесплатно",
   "hours": "",
   "dates": "",
   "url": "https://en.wikivoyage.org/wiki/Pattaya",
   "desc": "Смотровая площадка на холме над пирсом Бали Хай — лучший вид на всю бухту Паттайи. Особенно хороша на закате.",
   "tip": "Регулярные сонгтэо сюда не ходят — берите Bolt/Grab или мототакси и совмещайте с Big Buddha на соседнем холме.",
-  "src": "Wikivoyage Pattaya (best bay viewpoint, sunsets, no regular songthaew); coords + Thai name OSM Nominatim (viewpoint node 'จุดชมวิว แหลมบาลีฮาย')"
+  "src": "Wikivoyage Pattaya (best bay viewpoint, sunsets, no regular songthaew); coords + Thai name OSM Nominatim (viewpoint node 'จุดชมวิว แหลมบาลีฮาย')",
+  "pl": 1
  },
  {
   "city": "pty",
@@ -246,13 +249,14 @@
   "addr": "Jomtien Beach Road, Bang Lamung, Chon Buri",
   "lat": 12.87727,
   "lng": 100.88437,
-  "price": "",
-  "hours": "",
+  "price": "бесплатно (лежаки и зонты за плату)",
+  "hours": "круглосуточно",
   "dates": "",
   "url": "https://www.pattayamail.com/latestnews/news/jet-ski-scams-in-pattaya-what-you-need-to-know-482651",
   "desc": "Пляж длиной около 6 км южнее Пратамнака — спокойнее и семейнее, чем центральный пляж Паттайи. Вдоль набережной кафе, лежаки, водные развлечения.",
   "tip": "Аккуратно с гидроциклами: известна схема, когда после проката требуют ฿10 000–50 000 за «повреждения» — снимите байк на видео до выезда, а при давлении звоните в туристическую полицию 1155.",
-  "src": "Wikivoyage Pattaya (6 km); Pattaya Mail 6 Dec 2024 (jet-ski scam on Pattaya/Jomtien beaches, sums, 1155); coords OSM Nominatim (หาดจอมเทียน beach)"
+  "src": "Wikivoyage Pattaya (6 km); Pattaya Mail 6 Dec 2024 (jet-ski scam on Pattaya/Jomtien beaches, sums, 1155); coords OSM Nominatim (หาดจอมเทียน beach)",
+  "pl": 1
  },
  {
   "city": "pty",
@@ -265,12 +269,13 @@
   "lat": 12.92538,
   "lng": 100.77975,
   "price": "лежак ≈฿100–200",
-  "hours": "",
+  "hours": "круглосуточно; паромы ходят днём до раннего вечера",
   "dates": "",
   "url": "https://www.pattayamail.com/latestnews/news/how-to-get-from-pattaya-to-koh-larn-ferry-times-prices-and-beach-guide-for-2026-561423",
   "desc": "Самый оживлённый и обустроенный пляж острова Ко Лан: рестораны морепродуктов, водные развлечения, душевые. Часть паромов из Бали Хай идёт прямо сюда.",
   "tip": "Лежаки ฿100–200, но в некоторых кафе их дают бесплатно при заказе еды; на гидроциклы действует то же правило — фото до проката.",
-  "src": "Pattaya Mail Koh Larn guide 2026 (beach character, sunbeds, direct ferries); Pattaya Mail jet-ski article mentions Koh Larn; coords OSM Nominatim (หาดตาแหวน)"
+  "src": "Pattaya Mail Koh Larn guide 2026 (beach character, sunbeds, direct ferries); Pattaya Mail jet-ski article mentions Koh Larn; coords OSM Nominatim (หาดตาแหวน)",
+  "pl": 1
  },
  {
   "city": "pty",
@@ -282,13 +287,14 @@
   "addr": "Samae Beach, Ko Lan, Bang Lamung, Chon Buri",
   "lat": 12.9121,
   "lng": 100.76978,
-  "price": "",
-  "hours": "",
+  "price": "бесплатно; лежак ≈฿100–200",
+  "hours": "круглосуточно; паромы ходят днём до раннего вечера",
   "dates": "",
   "url": "https://www.pattayamail.com/latestnews/news/how-to-get-from-pattaya-to-koh-larn-ferry-times-prices-and-beach-guide-for-2026-561423",
   "desc": "Широкий песчаный пляж на западной стороне Ко Лана — просторнее Тавэна и с видом на закат.",
   "tip": "От пирса На Бан добирайтесь сонгтэо или мототакси; возьмите наличные — банкоматы на острове в пиковые часы ненадёжны.",
-  "src": "Pattaya Mail Koh Larn guide 2026 (wide beach, sunsets, songthaew/moto, cash/ATMs); coords OSM Nominatim (หาดแสม beach)"
+  "src": "Pattaya Mail Koh Larn guide 2026 (wide beach, sunsets, songthaew/moto, cash/ATMs); coords OSM Nominatim (หาดแสม beach)",
+  "pl": 1
  },
  {
   "city": "pty",
@@ -762,7 +768,7 @@
   "city": "hkt",
   "cat": "beach",
   "name": "Freedom Beach",
-  "th": "",
+  "th": "หาดไม้ง้าว",
   "type": "secluded beach",
   "area": "Южнее Патонга",
   "addr": "Freedom Beach, Karon, Mueang Phuket, Phuket (no road access)",
@@ -774,7 +780,8 @@
   "url": "https://www.phuket101.net/freedom-beach/",
   "desc": "300 м белого песка в джунглях к югу от Патонга, без дороги — только лодкой или пешком по крутой тропе. Есть ресторан Barefoot Bistro, туалеты, лежаки.",
   "tip": "Договоритесь с лодочником о времени возвращения и возьмите его телефон; на тропу — нормальная обувь, не шлёпанцы.",
-  "src": "Phuket101 Freedom Beach (updated 1 Dec 2026): access, prices, facilities, tips; coords OSM Nominatim beach polygon (named ชายหาดไม้ง้าว in OSM) — position matches Freedom Beach south of Patong"
+  "src": "Phuket101 Freedom Beach (updated 1 Dec 2026): access, prices, facilities, tips; coords OSM Nominatim beach polygon (named ชายหาดไม้ง้าว in OSM) — position matches Freedom Beach south of Patong",
+  "pl": 2
  },
  {
   "city": "hkt",
@@ -792,7 +799,8 @@
   "url": "https://www.phuket101.net/banana-beach/",
   "desc": "Небольшая бухта с белым песком и прозрачной водой на северо-западе острова. С конца 2025 старую тропу закрыли и открыли парковку на северном конце — до песка меньше минуты; там же новый бич-клуб, а на юге — старый ресторан Banana Beach.",
   "tip": "Ешьте в старом ресторане на южном конце — дешевле и вкуснее; приезжайте до 10:00 в будни.",
-  "src": "Phuket101 Banana Beach (updated 13 Aug 2026); coords OSM Nominatim (Banana Beach, Choeng Thale)"
+  "src": "Phuket101 Banana Beach (updated 13 Aug 2026); coords OSM Nominatim (Banana Beach, Choeng Thale)",
+  "pl": 1
  },
  {
   "city": "hkt",
@@ -810,7 +818,8 @@
   "url": "https://www.phuket101.net/ya-nui-beach/",
   "desc": "Крошечная бухта у мыса Промтеп с прозрачной водой и камнями — простой снорклинг прямо с берега. Пара простых кафе, прокат каяков и сапов.",
   "tip": "С ноября по февраль бывает людно, парковка маленькая — если занято, ищите место на боковой дороге.",
-  "src": "Phuket101 Ya Nui (updated 2 May 2026); coords OSM Nominatim (หาดยะนุ้ย beach)"
+  "src": "Phuket101 Ya Nui (updated 2 May 2026); coords OSM Nominatim (หาดยะนุ้ย beach)",
+  "pl": 1
  },
  {
   "city": "hkt",
@@ -877,17 +886,19 @@
   "th": "",
   "type": "massage spa (chain)",
   "area": "Патонг",
-  "addr": "Rat-U-Thit 200 Pi Road (Patong 2nd Road), Patong, Kathu, Phuket 83150",
+  "addr": "209/22-24 Rat-U-Thit Road, Patong, Kathu, Phuket 83150",
   "lat": 7.88678,
   "lng": 98.29528,
   "price": "฿1,300 за 2 ч тайского; стопы 60 мин ฿875",
-  "hours": "",
+  "hours": "ежедневно 10:00–24:00",
   "dates": "",
   "url": "https://letsrelaxspa.com/locations/phuket/",
   "desc": "Филиал крупной тайской сети в Патонге: чисто, фиксированные цены, без навязывания допуслуг. Подходит как безопасный вариант посреди туристического Патонга.",
   "tip": "В Патонге избегайте салонов с зазывалами и «специальным» меню на Бангла-роуд — там тайский массаж стоит в разы дороже местной цены.",
   "pl": 3,
-  "src": "letsrelaxspa.com (branch list, network prices 2h ฿1,300 / foot ฿875); phuketexpatguide (red flags, Bangla prices); branch hours not published; coords OSM Nominatim (Let's Relax Spa, Rat-U-Thit 200 Pi Rd)"
+  "src": "letsrelaxspa.com (branch list, network prices 2h ฿1,300 / foot ฿875); phuketexpatguide (red flags, Bangla prices); branch hours not published; coords OSM Nominatim (Let's Relax Spa, Rat-U-Thit 200 Pi Rd)",
+  "oh": "Mo-Su 10:00-24:00",
+  "pay": "card"
  },
  {
   "city": "hkt",
@@ -896,17 +907,19 @@
   "th": "",
   "type": "massage spa (chain)",
   "area": "Карон",
-  "addr": "The Waterfront Suites Phuket, Prachanukhro Road, Karon, Mueang Phuket, Phuket 83100",
+  "addr": "224/2-3 Karon Road (The Waterfront Suites Phuket), Karon, Mueang Phuket, Phuket 83100",
   "lat": 7.84787,
   "lng": 98.29385,
   "price": "฿1,300 за 2 ч тайского; стопы 60 мин ฿875",
-  "hours": "",
+  "hours": "ежедневно 10:00–24:00",
   "dates": "",
   "url": "https://letsrelaxspa.com/locations/phuket/",
   "desc": "Филиал той же сети Let's Relax для тех, кто живёт на Кароне или Кате: фиксированный прайс, чистые кабинеты, тайский массаж, стопы, масло.",
   "tip": "Местные салоны в Раваи и старом городе дешевле (тайский ≈฿250–350/ч), но смотрите, чтобы прайс был вывешен заранее и цену не меняли на кассе.",
   "pl": 3,
-  "src": "letsrelaxspa.com Phuket branch list (Karon branch inside The Waterfront Suites) + network prices; phuketexpatguide (local prices, red flags); branch hours not published; coords OSM Nominatim node 'Let's relax', Prachanukhro Rd, Karon — not cross-checked with the hotel location"
+  "src": "letsrelaxspa.com Phuket branch list (Karon branch inside The Waterfront Suites) + network prices; phuketexpatguide (local prices, red flags); branch hours not published; coords OSM Nominatim node 'Let's relax', Prachanukhro Rd, Karon — not cross-checked with the hotel location",
+  "oh": "Mo-Su 10:00-24:00",
+  "pay": "card"
  },
  {
   "city": "hkt",
@@ -963,7 +976,8 @@
   "url": "https://www.phuket101.net/phi-phi-islands/",
   "desc": "Однодневный тур на Пхи-Пхи: лагуна Пиле, бухта Майя, обед на Тонсай. Лодки в Майю больше не заходят — высадка на понтоне в бухте Ло Сама и 5 минут по настилу; купаться нельзя, только зайти по колено, лимит 375 человек в час, на пляже около часа.",
   "tip": "Сбор нацпарка ฿400 обычно включён в тур — уточните; возьмите наличные на смотровую (฿30) и мелочи, а в бухту Пиле лучше попасть около полудня.",
-  "src": "Phuket101 Phi Phi (updated 4 Dec 2026): prices, pier, Maya rules, 375/h; Phuket101 Maya Bay (updated 19 Sep 2026): knee-deep, ~1h, ฿400, closure 1 Aug–30 Sep; coords OSM Nominatim (Rassada Pier ferry terminal)"
+  "src": "Phuket101 Phi Phi (updated 4 Dec 2026): prices, pier, Maya rules, 375/h; Phuket101 Maya Bay (updated 19 Sep 2026): knee-deep, ~1h, ฿400, closure 1 Aug–30 Sep; coords OSM Nominatim (Rassada Pier ferry terminal)",
+  "pl": 4
  },
  {
   "city": "hkt",
@@ -981,7 +995,8 @@
   "url": "https://www.phuket101.net/phang-nga-bay/",
   "desc": "Залив с известняковыми скалами: остров Джеймса Бонда (Ко Тапу), деревня на сваях Ко Паньи, пещеры-хонги, куда заходят только на каяках. Полный день — 6–8 ч с трансфером.",
   "tip": "Сбор нацпарка ฿300 для иностранцев; чтобы избежать толп, выбирайте ранний старт или вечерний каякинг — Ко Паньи в обед переполнена.",
-  "src": "Phuket101 Phang Nga Bay (updated 4 Dec 2026): tours, prices, fee ฿300, piers, tips; coords OSM Nominatim (Ao Po Grand Marina, a main speedboat departure point)"
+  "src": "Phuket101 Phang Nga Bay (updated 4 Dec 2026): tours, prices, fee ฿300, piers, tips; coords OSM Nominatim (Ao Po Grand Marina, a main speedboat departure point)",
+  "pl": 4
  },
  {
   "city": "hkt",

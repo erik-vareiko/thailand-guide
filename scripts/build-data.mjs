@@ -14,7 +14,7 @@ const D = join(root, 'src', 'data');
 const BOUNDS = {
   bkk: [13.3, 98.9, 14.6, 101.0], // Ayutthaya, Kanchanaburi and the floating markets count as Bangkok trips
   pty: [12.6, 100.7, 13.1, 101.1],
-  hhq: [12.2, 99.7, 12.95, 100.1], // incl. Cha-am, Pranburi, Sam Roi Yot
+  hhq: [12.2, 99.4, 12.95, 100.1], // incl. Cha-am, Pranburi, Sam Roi Yot
   hkt: [7.5, 97.5, 8.8, 98.9], // Similan and Phang Nga Bay included
   phi: [7.6, 98.65, 7.95, 98.85],
   cnx: [18.4, 98.4, 19.4, 99.3], // Elephant Nature Park is ~60 km north

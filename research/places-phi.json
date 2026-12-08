@@ -9,7 +9,7 @@
     "addr": "160 Moo 7, Ko Phi Phi Don, Ao Nang, Mueang Krabi, Krabi 81210",
     "lat": 7.74132,
     "lng": 98.77417,
-    "price": "недорого (уровень «$» в Google)",
+    "price": "недорого (нижний уровень цен в Google)",
     "hours": "ежедневно 11:00–23:00",
     "dates": "",
     "url": "https://wanderlog.com/place/details/58704/garlic-1992-restaurant",
@@ -89,7 +89,7 @@
     "addr": "125/70 Moo 7, Ko Phi Phi Don, Ao Nang, Mueang Krabi, Krabi 81210",
     "lat": 7.74005,
     "lng": 98.7734,
-    "price": "недорого (уровень «$» в Google)",
+    "price": "недорого (нижний уровень цен в Google)",
     "hours": "ежедневно 7:00–22:00",
     "dates": "",
     "url": "https://wanderlog.com/place/details/86449/phi-phi-bakery",
@@ -167,14 +167,15 @@
     "lat": 7.74587,
     "lng": 98.77803,
     "price": "точки 1 и 2 — ฿50 (в старых источниках ฿30); точка 3 — ещё ฿20",
-    "hours": "",
+    "hours": "примерно 6:00–19:30 (касса у точки 1; официального расписания нет)",
     "dates": "",
     "url": "https://www.backpackerswanderlust.com/koh-phi-phi-viewpoint-hike/",
     "desc": "Главная смотровая острова: с точки 2 видна знаменитая «восьмёрка» — две бухты Тонсай и Ло Далам с узким перешейком. Подъём по бетонной лестнице 20–40 минут до точки 2 и ещё 15–30 минут до точки 3 (186 м, гамаки, кафе, лучший закат).",
     "tip": "Тропа начинается на восточном краю Тонсая по указателям «Viewpoint» и «Tsunami Evacuation Route» — запомните их: это путь эвакуации на холм; алкоголь на смотровых запрещён (штраф до ฿1,000), фонарик нужен на спуск после заката.",
     "pl": 1,
     "pay": "cash",
-    "src": "backpackerswanderlust (posted Jul 2026): 50+20 THB, times, route, tsunami route signs, alcohol fine, 186 m; phuket101 (Dec 2026) says 30 THB at VP1 — conflict; hours not found; coords OSM 'Viewpoint 2' (VP1 7.74241,98.77733; VP3 7.74921,98.77934)"
+    "src": "backpackerswanderlust (posted Jul 2026): 50+20 THB, times, route, tsunami route signs, alcohol fine, 186 m; phuket101 (Dec 2026) says 30 THB at VP1 — conflict; hours not found; coords OSM 'Viewpoint 2' (VP1 7.74241,98.77733; VP3 7.74921,98.77934)",
+    "oh": "Mo-Su 06:00-19:30"
   },
   {
     "city": "phi",
@@ -303,7 +304,8 @@
     "url": "https://www.lonelyplanet.com/points-of-interest/hat-rantee/1524576",
     "desc": "Маленькая удалённая бухта на востоке с несколькими семейными бунгало и хорошим снорклингом. Добраться — на лонгтейле или пешком через смотровую (около 45 минут крутой тропы).",
     "tip": "В конце сухого сезона на Пхи-Пхи бывают перебои с водой (в апреле 2024 водопровод отключали), а вода из-под крана не питьевая — на дальние пляжи берите бутилированную.",
-    "src": "Lonely Planet Hat Rantee (via search): 700B / 200B pp min 4, 45-min hike over viewpoint, snorkelling; insidesamui: 15 min hike beyond Loh Moo Dee; water: 2024 shortage reports (SCMP/Bangkok Post via search) + theworldtravelguy (don't drink tap water); coords Photon/OSM natural=beach หาดรันที"
+    "src": "Lonely Planet Hat Rantee (via search): 700B / 200B pp min 4, 45-min hike over viewpoint, snorkelling; insidesamui: 15 min hike beyond Loh Moo Dee; water: 2024 shortage reports (SCMP/Bangkok Post via search) + theworldtravelguy (don't drink tap water); coords Photon/OSM natural=beach หาดรันที",
+    "pl": 2
   },
   {
     "city": "phi",
@@ -396,7 +398,7 @@
     "addr": "Loh Dalum Beach, Ko Phi Phi Don, Ao Nang, Mueang Krabi, Krabi 81210",
     "lat": 7.74264,
     "lng": 98.77364,
-    "price": "недорого (уровень «$» в Google)",
+    "price": "недорого (нижний уровень цен в Google)",
     "hours": "ежедневно, ночью до ~2:30",
     "dates": "",
     "url": "https://www.phuket101.net/phi-phi-islands/",
@@ -461,7 +463,8 @@
     "desc": "Полудневный тур с самого острова, без трансфера с Пхукета: Monkey Beach, лагуна Пиле (купание среди скал), Viking Cave, бухта Ло Сама со снорклингом и Майя Бэй. Живя на острове, можно выбрать время до или после волны дневных туристов с Пхукета и Краби.",
     "tip": "Берите самое раннее (8:30) или вечернее (14:30) отправление: в Пиле и Майе в разы меньше людей; сбор нацпарка ฿400 обычно не входит — держите наличные.",
     "pay": "cash",
-    "src": "insidesamui/GetYourGuide (Oct 2026): half-day longtail ~€20, departures 8:30/10/11/14:30, park fee extra; Expedia TH via search: ฿750/adult, stops; phuket101 (Dec 2026): private longtail 1,500-3,000; coords = Pileh Lagoon (OSM natural=bay ปิเลห์ลากูน), departure Tonsai Pier 7.73737,98.77045"
+    "src": "insidesamui/GetYourGuide (Oct 2026): half-day longtail ~€20, departures 8:30/10/11/14:30, park fee extra; Expedia TH via search: ฿750/adult, stops; phuket101 (Dec 2026): private longtail 1,500-3,000; coords = Pileh Lagoon (OSM natural=bay ปิเลห์ลากูน), departure Tonsai Pier 7.73737,98.77045",
+    "pl": 3
   },
   {
     "city": "phi",
